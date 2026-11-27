@@ -13,3 +13,7 @@ Browsers cannot save files to a static site. The upload control appears only in 
 ## Deploy
 **Netlify:** push to GitHub → New site from Git → build `npm run build`, publish `dist`. Add `VITE_FORM_ENDPOINT` under Site settings → Environment variables.
 **Vercel:** Import repo → framework Vite (auto) → add the same env variable → Deploy.
+npm run build
+git add src/components/Hero.jsx
+git commit -m "Fix profile image path"
+git push origin main
